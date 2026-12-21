@@ -3,14 +3,6 @@
     "title": "「chanpro-gather(チャットとポスト統一)」",
     "like_before": 104,
     "like_after": 104,
-    "views_before": 1014,
-    "views_after": 1018,
-    "updated_at": "2026-11-21T04:11:02.764230+00:00"
-  },
-  {
-    "title": "「chanpro-gather(チャットとポスト統一)」",
-    "like_before": 104,
-    "like_after": 104,
     "views_before": 1032,
     "views_after": 1043,
     "updated_at": "2026-11-24T06:49:29.630840+00:00"
@@ -126,5 +118,13 @@
     "views_before": 11,
     "views_after": 13,
     "updated_at": "2026-12-19T23:18:07.665450+00:00"
+  },
+  {
+    "title": "「ライブ2D」",
+    "like_before": 6,
+    "like_after": 6,
+    "views_before": 41,
+    "views_after": 43,
+    "updated_at": "2026-12-21T08:32:44.221180+00:00"
   }
 ]
